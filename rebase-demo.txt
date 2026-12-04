@@ -2,3 +2,7 @@ REBASE DEMONSTRATION
 
 Feature: Student Placement Dashboard
 Status: Development Started
+
+Dashboard Components:
+1. Student Profile Summary
+2. Application Status Overview
