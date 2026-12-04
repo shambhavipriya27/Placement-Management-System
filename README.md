@@ -2,9 +2,7 @@ PLACEMENT MANAGEMENT SYSTEM
 
 
 
-A centralized system for managing college placement activities.
-
-
+A centralized platform for managing student profiles and placement activities.
 
 Project Modules:
 
