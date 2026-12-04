@@ -1,0 +1,15 @@
+COMPANY AND JOB POSTING MANAGEMENT
+
+Company ID: CMP001
+Company Name: ABC Technologies
+Industry: Information Technology
+Location: Bengaluru
+
+JOB DETAILS
+
+Job Role: Software Developer
+Required Skills: C++, Python, SQL
+Minimum CGPA: 7.00
+Maximum Backlogs: 0
+
+Recruitment Status: Open
