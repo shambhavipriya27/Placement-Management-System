@@ -1,0 +1,25 @@
+STUDENT REGISTRATION AND PROFILE MANAGEMENT
+
+Student ID: STU001
+Student Name: Sample Student
+Department: Computer Science and Engineering
+Academic Year: Second Year
+
+REGISTRATION DETAILS
+
+Registration Status: Pending
+Profile Status: Incomplete
+
+ACADEMIC DETAILS
+
+Current CGPA: 8.50
+Backlogs: 0
+Eligibility Status: Under Review
+
+PLACEMENT PREFERENCES
+
+Preferred Domain: Software Development
+Preferred Job Location: Bengaluru
+Placement Preference: Not Selected
+
+END OF STUDENT RECORD

@@ -1,0 +1,20 @@
+PLACEMENT MANAGEMENT SYSTEM
+
+
+
+A centralized system for managing college placement activities.
+
+
+
+Project Modules:
+
+1\. Student Registration and Profile Management
+
+2\. Company and Job Posting Management
+
+3\. Placement Application and Eligibility Verification
+
+
+
+Developed as part of the Version Control and Git laboratory.
+
