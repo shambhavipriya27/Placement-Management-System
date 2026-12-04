@@ -1,0 +1,7 @@
+PROJECT DEVELOPMENT NOTES
+
+1. Student module handles registration and profiles.
+2. Company module manages job postings.
+3. Placement module verifies eligibility and applications.
+4. Git is used to track project modifications.
+5. Feature development will be maintained using branches.
