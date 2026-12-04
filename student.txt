@@ -22,4 +22,10 @@ Preferred Domain: Software Development
 Preferred Job Location: Bengaluru
 Placement Preference: Not Selected
 
+CONTACT DETAILS
+
+Email: student001@example.com
+Phone: 9876543210
+Profile Visibility: Public
+
 END OF STUDENT RECORD
