@@ -1,0 +1,17 @@
+PLACEMENT NOTIFICATION MODULE
+
+Notification ID: NOT001
+
+NOTIFICATION FEATURES
+
+1. Student application submission notification
+2. Application approval notification
+3. Application rejection notification
+4. Interview scheduling notification
+5. Placement selection notification
+
+NOTIFICATION SETTINGS
+
+Notification Channel: Email
+Notification Status: Enabled
+Delivery Status: Pending
