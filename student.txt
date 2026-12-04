@@ -28,4 +28,11 @@ Email: student001@example.com
 Phone: 9876543210
 Profile Visibility: Public
 
+SKILLS AND ACHIEVEMENTS
+
+Programming Languages: C++, Python
+Technical Skills: Data Structures, DBMS
+Certifications: Programming Fundamentals
+Profile Completion: 100%
+
 END OF STUDENT RECORD
