@@ -12,7 +12,3 @@ Project Modules:
 
 Developed as part of the Version Control and Git laboratory.
 
-REMOTE COLLABORATION
-
-This project supports collaborative development through GitHub.
-Remote changes are synchronized using fetch and pull operations.
