@@ -15,3 +15,9 @@ ELIGIBILITY VERIFICATION
 Minimum Required CGPA: 7.00
 Maximum Allowed Backlogs: 0
 Verification Status: Pending
+
+ELIGIBILITY VALIDATION CORRECTION
+
+Corrected Minimum CGPA Requirement: 7.50
+Eligibility Rule Status: Corrected
+Validation Result: Updated
