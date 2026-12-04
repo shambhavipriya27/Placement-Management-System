@@ -12,3 +12,8 @@ Project Modules:
 
 Developed as part of the Version Control and Git laboratory.
 
+PROJECT DEVELOPMENT UPDATE
+
+The placement management system supports student dashboard development.
+Additional modules are being developed independently.
+
