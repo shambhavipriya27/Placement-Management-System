@@ -21,8 +21,3 @@ ELIGIBILITY VALIDATION CORRECTION
 Corrected Minimum CGPA Requirement: 7.50
 Eligibility Rule Status: Corrected
 Validation Result: Updated
-
-INCORRECT ELIGIBILITY RULE
-
-Minimum CGPA Requirement: 9.50
-Eligibility Rule Status: Incorrect
