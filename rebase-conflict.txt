@@ -1,1 +1,5 @@
+REBASE CONFLICT DEMONSTRATION
+
 Minimum CGPA Requirement: 8.50
+Eligibility Status: Under Review
+Feature Update: Conflict Successfully Resolved
