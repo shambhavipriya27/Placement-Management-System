@@ -13,3 +13,21 @@ Minimum CGPA: 7.00
 Maximum Backlogs: 0
 
 Recruitment Status: Open
+
+RECRUITMENT PROCESS
+
+Selection Rounds:
+1. Online Assessment
+2. Technical Interview
+3. HR Interview
+
+Application Deadline: 31-12-2026
+Recruitment Mode: Online
+
+ADDITIONAL JOB REQUIREMENTS
+
+Minimum Qualification: B.Tech
+Eligible Departments: CSE, ISE, ECE
+Required Experience: Fresher
+Job Type: Full Time
+Number of Openings: 25

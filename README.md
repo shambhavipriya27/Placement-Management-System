@@ -1,18 +1,13 @@
 PLACEMENT MANAGEMENT SYSTEM
 
-
-
-A centralized platform for managing student profiles and placement activities.
+A centralized platform for managing student profiles, company recruitment, and placement activities.
 
 Project Modules:
 
-1\. Student Registration and Profile Management
+1. Student Registration and Profile Management
 
-2\. Company and Job Posting Management
+2. Company and Job Posting Management
 
-3\. Placement Application and Eligibility Verification
-
-
+3. Placement Application and Eligibility Verification
 
 Developed as part of the Version Control and Git laboratory.
-
