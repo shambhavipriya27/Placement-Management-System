@@ -1,0 +1,8 @@
+PLACEMENT MANAGEMENT SYSTEM - VERSION 1.1.0
+
+New Features:
+1. Student Placement Dashboard
+2. Application Status Overview
+3. Improved Eligibility Tracking
+
+Release Status: Stable
