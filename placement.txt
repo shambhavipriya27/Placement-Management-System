@@ -1,0 +1,17 @@
+PLACEMENT APPLICATION AND ELIGIBILITY VERIFICATION
+
+Application ID: APP001
+Student ID: STU001
+Company ID: CMP001
+
+APPLICATION DETAILS
+
+Applied Role: Software Developer
+Application Status: Submitted
+Application Date: 04-12-2026
+
+ELIGIBILITY VERIFICATION
+
+Minimum Required CGPA: 7.00
+Maximum Allowed Backlogs: 0
+Verification Status: Pending
