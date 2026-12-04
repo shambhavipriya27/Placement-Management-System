@@ -2,7 +2,7 @@ PLACEMENT MANAGEMENT SYSTEM
 
 
 
-A centralized system for managing college placement activities.
+A centralized platform for managing company recruitment and job postings.
 
 
 
